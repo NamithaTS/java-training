@@ -1,0 +1,22 @@
+# Maven
+target/
+*.log
+
+# Java
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application config
+application.properties
+
+# Logs
+logs/
+*.log

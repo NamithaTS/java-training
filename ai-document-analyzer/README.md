@@ -1,0 +1,5 @@
+# AI Document Analyzer
+
+AI Document Analyzer is a Spring Boot application that allows users to upload a PDF document and generate an AI-based summary of its content. The system extracts text from the uploaded PDF using Apache PDFBox and sends the extracted content to the OpenAI API to produce a concise summary. The generated summary is then returned through a REST API and can also be stored in a database for future reference. This project demonstrates the integration of RESTful services, AI capabilities, and database storage within a clean and modular backend architecture.
+
+The application is built using Java 17 and Spring Boot, with Maven used for dependency management. It includes components such as controllers for handling API requests, services for processing documents and communicating with the OpenAI API, utility classes for text chunking, and models for structuring responses. Logging and global exception handling are implemented to ensure reliability and easier debugging. APIs can be tested using Postman, and the system provides a simple and scalable approach to automatically summarizing document content using artificial intelligence.
